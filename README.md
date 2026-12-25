@@ -15,12 +15,11 @@ My goal is to build interactive tools, simulations, and scalable software, aimin
 ---
 
 ### 🚀 What I'm Working On
-- 🔭 Building: **[Name of your first project, e.g., Interactive Pathfinding Visualizer]**
-- 🌱 Learning: **[e.g., Applied math for 3D graphics / Algorithm optimization]**
+- 🔭 Built: **[Interactive Fractal Tree](https://fernandacamilavril-hue.github.io/interactive-fractal-tree/)** — generative art with recursion, wind physics & floating quotes.
+- 🌱 Learning: **Applied math for graphics, JavaScript Canvas & C++ fundamentals**
 - 💡 Interests: *Computer Graphics, Pipeline Tools, Software Architecture & Creative Coding*
 
 ---
 
 ### 📫 Connect with me
-* **LinkedIn:** [your-linkedin-link]
-* **Email:** [your-email@example.com]
+* **Email:** fernandacamilavril@gmail.com

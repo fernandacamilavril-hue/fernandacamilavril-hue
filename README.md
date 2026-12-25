@@ -1,4 +1,4 @@
-# Hi there! I'm Camila Fernanda Ortiz Chavez👋
+# Hi there! I'm Camila Ortiz Chavez👋
 
 🎓 **3rd-semester Software Engineering student** passionate about the intersection of **code, computer graphics, and creativity**.
 

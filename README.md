@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there! I'm Camila Fernanda Ortiz Chavez👋
 
-<!--
-**fernandacamilavril-hue/fernandacamilavril-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **3rd-semester Software Engineering student** passionate about the intersection of **code, computer graphics, and creativity**.
 
-Here are some ideas to get you started:
+My goal is to build interactive tools, simulations, and scalable software, aiming for engineering roles at animation studios (like Pixar/DreamWorks) and tech companies (like Google/Meta).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+
+* **Languages:** Python, C++, JavaScript / TypeScript
+* **Graphics & Creative Coding:** HTML5 Canvas, Pygame, Blender (Python API), OpenCV
+* **Fundamentals:** Data Structures, Algorithms, Git & GitHub
+* **Currently Learning:** [e.g., Ray Tracing, WebGL, Modern C++]
+
+---
+
+### 🚀 What I'm Working On
+- 🔭 Building: **[Name of your first project, e.g., Interactive Pathfinding Visualizer]**
+- 🌱 Learning: **[e.g., Applied math for 3D graphics / Algorithm optimization]**
+- 💡 Interests: *Computer Graphics, Pipeline Tools, Software Architecture & Creative Coding*
+
+---
+
+### 📫 Connect with me
+* **LinkedIn:** [your-linkedin-link]
+* **Email:** [your-email@example.com]
